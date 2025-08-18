@@ -1,4 +1,4 @@
 {
-  "example_mod.configuration.client": "client",
-  "example_mod.configuration.example": "example"
+  "perennial_pastries.configuration.client": "client",
+  "perennial_pastries.configuration.example": "example"
 }

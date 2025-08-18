@@ -12,17 +12,17 @@
 		"issues": "https://github.com/${github}/${name}/issues"
 	},
 	"license": "${license}",
-	"icon": "assets/${id}/textures/mod_logo.png",
+	"icon": "assets/${id}/textures/mod_logo.gif",
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			"${group}.${namespace}.${name}"
+			"${group}.${namespace}.PerennialPastries"
 		],
 		"client": [
-			"${group}.${namespace}.${name}"
+			"${group}.${namespace}.PerennialPastries"
 		],
 		"fabric-datagen": [
-			"${group}.${namespace}.foundation.data.${name}Datagen"
+			"${group}.${namespace}.foundation.data.PerennialPastriesDatagen"
 		]
 	},
 	"mixins": [

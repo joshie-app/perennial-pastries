@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:pumpkin",
+    "minecraft:brown_egg",
+    "minecraft:sugar"
+  ],
+  "result": {
+    "count": 1,
+    "id": "perennial_pastries:spiced_pumpkin_pie"
+  }
+}

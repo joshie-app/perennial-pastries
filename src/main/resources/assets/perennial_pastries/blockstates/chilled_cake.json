@@ -1,0 +1,11 @@
+{
+  "variants": {
+    "bites=0": { "model": "perennial_pastries:block/chilled_cake" },
+    "bites=1": { "model": "perennial_pastries:block/chilled_cake_slice1" },
+    "bites=2": { "model": "perennial_pastries:block/chilled_cake_slice2" },
+    "bites=3": { "model": "perennial_pastries:block/chilled_cake_slice3" },
+    "bites=4": { "model": "perennial_pastries:block/chilled_cake_slice4" },
+    "bites=5": { "model": "perennial_pastries:block/chilled_cake_slice5" },
+    "bites=6": { "model": "perennial_pastries:block/chilled_cake_slice6" }
+  }
+}

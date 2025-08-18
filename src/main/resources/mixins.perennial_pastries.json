@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "joshie.perennialpastries.mixins",
+  "compatibilityLevel": "JAVA_17",
+  "minVersion": "0.8",
+  "plugin": "joshie.perennialpastries.MixinPlugin",
+  "mixins": [
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "client": [
+  ]
+}
